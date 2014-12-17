@@ -10,11 +10,10 @@ With subcommands you can specify the way of command execution. If you want to no
 
 ### Usage
 ```bash
-jrs import <options> <file name> <subcommands>
+jrs import <options> <file name> <subcommand> ... <subcommand>
 ```
 Real example
 ```bash
 jrs import --zip /Users/alexkrasnyaskiy/test/test-import-data.zip
 ```
-
 
