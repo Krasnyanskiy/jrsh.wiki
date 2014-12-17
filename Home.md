@@ -1,1 +1,2 @@
-~
+## JRS Command Line Tool Wiki
+This wiki provides a location for the Jaspersoft community to read and share best practices, samples/examples, troubleshooting, and how-to information with one another. If you see a mistake in the content, go ahead and change it—most content is editable by any community member. Please add any content that you think is valuable. For more information on this Wiki and how to use it, Click Here  (a new window or tab will open).
