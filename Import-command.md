@@ -14,7 +14,5 @@ jrs <options> import <options> <file name> <first-subcommand> <second-subcommand
 ```
 Real example
 ```bash
-jrs --server http://54.163.3.100/jasperserver-pro --username superuser --password superuser 
-    import --zip /Users/alexkrasnyaskiy/test/test-import-data.zip
-    with-access-events
+jrs -s http://54.163.3.100/jasperserver-pro -u admin -p admin import --z /Users/alexkrasnyaskiy/test/test-import-data.zip with-access-events
 ```
