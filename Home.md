@@ -8,4 +8,4 @@ Here is a list of commands which you can use:
 
 # Road map of version 1.0
 
-You can find completed feature list [here](https://github.com/Krasnyanskiy/jrs-command-line-tool/wiki/Feature-list).
+You can find expandable feature list [here](https://github.com/Krasnyanskiy/jrs-command-line-tool/wiki/Feature-list).
