@@ -1,5 +1,5 @@
-Welcome!
-List of commands:
+# Welcome!
+Here is a list of commands which you can use:
 * [Help](https://github.com/Krasnyanskiy/jrs-command-line-tool/wiki/Help-command)
 * [Show](https://github.com/Krasnyanskiy/jrs-command-line-tool/wiki/Show-command)
 * [Import](https://github.com/Krasnyanskiy/jrs-command-line-tool/wiki/Import-command)
