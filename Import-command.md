@@ -10,7 +10,7 @@ With subcommands you can specify the way of command execution. If you want to no
 
 ### Usage
 ```bash
-jrs <options> import <options> <file name> <first-subcommand> <second-subcommand> ... <last-subcommand>
+jrs <options> import <options> <file> <first-subcommand> <second-subcommand> ... <last-subcommand>
 ```
 Real example
 ```bash
