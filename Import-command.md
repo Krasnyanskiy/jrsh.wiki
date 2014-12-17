@@ -8,7 +8,7 @@ With subcommands you can specify the way of command execution. Notice that each 
 * with-monitoring-events
 * with-events
 
-If you don't want to specify subcommand just don't add it.
+If you don't want to specify a subcommand just don't add it.
 ### Usage
 ```bash
 jrs <options> import <options> <file> [sequence of subcommands]
