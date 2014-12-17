@@ -1,7 +1,7 @@
 ### Description
 Use the following command to upload a catalog as a zip file and import it with the given options. Specify options as subcommands. You must be authenticated as the system admin (superuser) to use the command. Jaspersoft does not recommend uploading files greater than 2 gigabytes.
 
-### Subcommands
+### Available subcommands
 With subcommands you can specify the way of command execution. If you want to not specify subcommand just don't add it.
 * with-audit-events
 * with-access-events
