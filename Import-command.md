@@ -3,10 +3,10 @@ Use the following command to upload a catalog as a zip file and import it with t
 
 ### Subcommands
 With subcommands you can specify the way of command execution. If you want to not specify subcommand just don't add it.
-* with-audit-events
-* with-access-events
-* with-monitoring-events
-* with-events
+* with-audit-events (imports audit events if they are included in the catalog)
+* with-access-events (restores the date, time, and user name of last modification if they are included in the catalog to import)
+* with-monitoring-events (imports audit events if they are included in the catalog)
+* with-events (?)
 
 ### Usage
 ```bash
@@ -16,6 +16,5 @@ Real example
 ```bash
 jrs import --zip /Users/alexkrasnyaskiy/test/test-import-data.zip
 ```
-
 
 
