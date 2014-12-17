@@ -1,1 +1,1 @@
-:hankey: 
+Mr :hankey: is greeting you on wiki page of JrsCliToolApp!
