@@ -15,7 +15,7 @@ jrs <options> import <options> <file> [sequence of subcommands]
 ```
 Real example
 ```shell
-jrs -s 'http://54.163.3.100/jasperserver-pro' -u admin -p secret \
+jrs -s http://54.163.3.100/jasperserver-pro -u admin -p secret \
 import -z /Users/alexkrasnyanskiy/test/test-import-data.zip \
 with-access-events
 ```
