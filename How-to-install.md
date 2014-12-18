@@ -2,3 +2,4 @@ To install [Command Line Tool](https://github.com/Krasnyanskiy/jrs-command-line-
 ```java
 mvn clean install
 ```
+After that you can find compiled binary files in your target directory.
