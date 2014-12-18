@@ -14,5 +14,6 @@ jrs <options> show <options>
 Real example
 
 ```bash
-jrs -s http://54.163.3.100/jasperserver-pro -u admin -p secret show resources --path /public/monitoring/reports
+jrs -s http://54.163.3.100/jasperserver-pro -u admin -p secret / 
+show resources --path /public/monitoring/reports
 ```
