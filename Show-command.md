@@ -1,13 +1,12 @@
 ### Description
 
-Use the following command to show to obtain any resource or meta information about the server.
+Use the following command to show resource tree or server meta information.
 
 ### Available subcommands
 With subcommands you can specify the way of command execution. Notice that each subcommand represents a single option.
 * server-info
 * repo
 
-If you don't want to specify a subcommand just don't add it.
 ### Usage
 ```bash
 jrs <options> show <options>
