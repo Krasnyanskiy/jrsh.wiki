@@ -9,7 +9,7 @@ With subcommands you can specify the way of command execution. Notice that each 
 
 ### Usage
 ```bash
-jrs <options> show <options> [subcommands]
+jrs <options> show [subcommands with options]
 ```
 Real example
 
