@@ -10,4 +10,4 @@ According to customers requirements we have selected the following list of featu
 
 **Extend AOP for commands**
 * status of task: _in progress_:construction: 
-* issue link: ---
+* issue link: https://github.com/Krasnyanskiy/jrs-command-line-tool/issues/19
