@@ -1,12 +1,12 @@
 ### Usage
 ```bash
-jrs <options> import <options> <file> [sequence of subcommands]
+jrsh <options> import <file> <options>
 ```
 Real example
 
 ```bash
-jrs -s "http://54.163.3.100/jasperserver-pro" -u "admin" -p "secret" \
-import -z "/Users/alexkrasnyanskiy/test/test-import-data.zip with-access-events"
+jrsh --server "http://54.163.3.100/jasperserver-pro" --username "admin" --password "secret" \
+import "/Users/alexkrasnyanskiy/test/test-import-data.zip" with-access-events
 ```
 
 ### Description
