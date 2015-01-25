@@ -12,7 +12,7 @@ jrsh <options> import <file> <options>
 
 If you don't specify any option, `import` command will be executed with default options `without-update` and `without-events`.
 
-#### Real example
+#### Real life example
 
 ```bash
 jrsh \ 
