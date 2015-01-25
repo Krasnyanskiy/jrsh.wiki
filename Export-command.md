@@ -42,6 +42,17 @@ And JRSH supports as well export of users
 jrsh <server_opts> export user "jasperadmin"
 ```
  
+#### Real life example
+```bash
+jrsh \
+--server "http://54.163.3.100/jasperserver-pro" \ 
+--username "superuser" \
+--password "superuser" \
+export "/public/Samples/Reports" \
+without-users-and-roles
+```
+
+
 ## Description
 
 Use the following command to download an exported resource or resources as a zip file. Please notice that you must be authenticated as the system admin (superuser) for the export services.
