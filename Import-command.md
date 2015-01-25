@@ -2,7 +2,7 @@
 ```bash
 jrsh <options> import <file> <options>
 ```
-#### List of possible options:
+#### List of possible options
 * with-audit-events
 * with-access-events
 * with-monitoring-events
