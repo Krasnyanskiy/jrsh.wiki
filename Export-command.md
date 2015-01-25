@@ -19,7 +19,7 @@ you'll get a `zip file` with exported JRS configuration. Similarly, you can get 
 jrsh <server_opts> \ 
 export "/public/Samples/Dashboards/2._Performance_Summary_Dashboard"
 ```
-JRSH provides an opportunity to add some additional keys to the `<path>` option as you may see in example below
+JRSH provides you an opportunity to add some additional keys to the `<path>` option as you may see in example below
 
 ```bash
 jrsh <server_opts> \ 
