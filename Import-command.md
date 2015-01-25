@@ -5,8 +5,9 @@ jrsh <options> import <file> <options>
 Real example
 
 ```bash
-jrsh --server "http://54.163.3.100/jasperserver-pro" \ 
---username \ "admin" \
+jrsh \ 
+--server "http://54.163.3.100/jasperserver-pro" \ 
+--username "admin" \
 --password "secret" \
 import "/Users/alexkrasnyanskiy/test/test-import-data.zip" \ 
 with-access-events with-monitoring-events with-update
