@@ -2,7 +2,17 @@
 ```bash
 jrsh <options> import <file> <options>
 ```
-Real example
+#### List of possible options:
+* with-audit-events
+* with-access-events
+* with-monitoring-events
+* with-events
+* with-update
+* with-skip-user-update
+
+If you don't specify any option, `import` command will be executed with default options `without-update` and `without-events`.
+
+#### Real example
 
 ```bash
 jrsh \ 
