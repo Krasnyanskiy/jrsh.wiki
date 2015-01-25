@@ -9,4 +9,4 @@ help export
 
 ### Description
 
-Use the following command to get an a list of available commands and general description of the application. Specify option as command to see detailed help for mentioned command.
+Use the following command to get a list of available commands and general description of the application. Specify option as command to see detailed help for mentioned command.
