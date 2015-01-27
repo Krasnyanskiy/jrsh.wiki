@@ -2,9 +2,13 @@
 ```bash
 help <command>
 ```
-It is also possible to get help on any command in the application
+It is also possible to get help on any command in the application.
+
+##### Examples 
 ```bash
 help export
+help import
+help show
 ```
 
 ### Description
