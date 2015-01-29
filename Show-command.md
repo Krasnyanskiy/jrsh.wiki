@@ -1,1 +1,5 @@
-Will be available soon.
+###Usage
+
+```bush
+show server-info
+```
