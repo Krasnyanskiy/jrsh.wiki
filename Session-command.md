@@ -1,6 +1,6 @@
 ###Usage
 ```bash
->>> session
+session
 ```
 #### Output Example
 ```bash
