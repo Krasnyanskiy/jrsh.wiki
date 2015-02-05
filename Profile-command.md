@@ -11,7 +11,7 @@
 * `save`
 * `list`
 
-When you login first time to JRS you create in-memory profile. To add that profile to your configuration file you should execute a subcommand
+When you login first time to JRS you create in-memory profile. To add that profile into your configuration file you should execute a subcommand
 ```bash
 >>> profile save
 ```
