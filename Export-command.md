@@ -8,6 +8,7 @@
 * `<path>`
 * `user`
 * `role`
+
 If you'll specify an `all` option
 ```bash
 export all
