@@ -12,7 +12,7 @@ If you'll specify an `all` option
 ```bash
 export all
 ```
-you'll get a `zip file` with exported JRS configuration, and it would be saved into your current app folder. Similarly, you can get some particular resource if you'll specify a `<path>`
+you'll get a `zip file` with exported JRS configuration, and it would be saved into your current app folder. Similarly, you can get some particular resource if you'll specify a `<path>` as shown in the example below
 ```bash
 export "/public/Samples/Dashboards/2._Performance_Summary_Dashboard"
 ```
