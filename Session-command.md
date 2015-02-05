@@ -2,11 +2,7 @@
 ```bash
 >>> session
 ```
-#### Example
-```bash
->>> session
-```
-#### Output
+#### Output Example
 ```bash
 Server URL:		"http://localhost:8080/jasperserver-pro"
 Username:		"superuser"
