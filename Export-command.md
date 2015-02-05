@@ -33,7 +33,7 @@ It is also possible to get any role as resource
 ```bash
 export role "MyOrg/ROLE_ADMIN"
 ```
-And JRSH supports as well export of users
+Furthermore JRSH supports users export
 ```bash
 export user "jasperadmin"
 ``` 
