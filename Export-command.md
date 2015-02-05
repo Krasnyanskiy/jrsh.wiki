@@ -42,4 +42,4 @@ export user "jasperadmin"
 >>> export "/public/Samples/Reports" without-users-and-roles
 ```
 ## Description
-Use the following command to download an exported resource or resources as a zip file. Please notice that you must be authenticated as the system admin (superuser) for the export services.
+Use the following command to download exported resource as zip file. Please notice that you must be authenticated as the system admin (superuser) for the export services.
