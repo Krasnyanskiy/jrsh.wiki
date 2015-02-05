@@ -1,13 +1,13 @@
 ###Usage
-```bush
+```bash
 >>> session
 ```
 #### Example
-```bush
+```bash
 >>> session
 ```
 #### Output
-```bush
+```bash
 Server URL:		http://localhost:8080/jasperserver-pro
 Username:		superuser
 Organization:	unknown
