@@ -13,7 +13,7 @@
 
 When you login first time to JRS you create in-memory profile. To add that profile into your configuration file you should execute a subcommand
 ```bash
->>> profile save
+>>> profile save <name>
 ```
 To show all available profile names you can execute the next subcommand
 ```bash
