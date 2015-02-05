@@ -11,6 +11,21 @@
 * `save`
 * `list`
 
+When you login first time to JRS you create in-memory profile. To add that profile to your configuration file you should execute a subcommand
+```bash
+>>> profile save
+```
+To show all available profile names you can execute the next subcommand
+```bash
+>>> profile list
+```
+### Output Example
+```bash
+   JRS-1
+   JRS-2
+   JRS-3
+test
+```
 ## Description
 The following command makes manipulations with profile configuration. It allows you to load profile configuration, save current profile into the configuration file, and show all available profile names.
 
