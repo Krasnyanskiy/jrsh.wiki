@@ -4,7 +4,6 @@
 >>> export <options>
 ```
 #### List of export options
-You could specify such option as
 * `all`
 * `<path>`
 * `user`
