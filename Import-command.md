@@ -13,7 +13,7 @@
 If you don't specify any option, `import` command will be executed with default options `without-update` and `without-events`.
 #### Real life example
 ```bash
-import "/Users/alexkrasnyanskiy/test/test-import-data.zip" \ 
+>>> import "/Users/alexkrasnyanskiy/test/test-import-data.zip" \ 
 with-access-events with-monitoring-events with-update
 ```
 ### Description
