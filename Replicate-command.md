@@ -1,9 +1,9 @@
 ###Usage
-```bush
+```bash
 replicate <profile-src-name> to <profile-dest-name>
 ```
 #### Example
-```bush
+```bash
 >>> replicate "JRS-1" to "JRS-2"
 ```
 ###Description
