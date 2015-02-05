@@ -1,6 +1,6 @@
 ### Usage
 ```bash
->>> import <file> <options>
+import <file> <options>
 ```
 #### List of possible options
 * with-audit-events
