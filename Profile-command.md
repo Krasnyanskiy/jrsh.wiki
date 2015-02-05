@@ -24,7 +24,7 @@ To show all available profile names you can execute the next subcommand
    JRS-1
    JRS-2
    JRS-3
-test
+   JRS-4
 ```
 ## Description
 The following command makes manipulations with profile configuration. It allows you to load profile configuration, save current profile into the configuration file, and show all available profile names.
