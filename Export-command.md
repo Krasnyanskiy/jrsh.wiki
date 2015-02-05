@@ -39,7 +39,7 @@ export user "jasperadmin"
 ``` 
 #### Real life example
 ```bash
-export "/public/Samples/Reports" without-users-and-roles
+>>> export "/public/Samples/Reports" without-users-and-roles
 ```
 ## Description
 Use the following command to download an exported resource or resources as a zip file. Please notice that you must be authenticated as the system admin (superuser) for the export services.
