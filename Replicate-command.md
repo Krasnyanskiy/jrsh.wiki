@@ -11,5 +11,5 @@ Use the following command to replicate JasperReports Server configuration from o
 
 Please note that you should place the profile configuration file with name `profile.yml` into the `config` folder in your application root.
 ```
-\config\profiles.yml
+\conf\profiles.yml
 ```
