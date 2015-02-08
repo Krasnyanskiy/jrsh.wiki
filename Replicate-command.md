@@ -9,7 +9,7 @@ replicate <profile-src-name> to <profile-dest-name>
 ###Description
 Use the following command to replicate JasperReports Server configuration from one JRS to another. It makes replication of whole JRS resources.
 
-Please note that you should place the profile configuration file with name `profile.yml` into the `config` folder in your application root.
+Please notice that you should place the profile configuration file with name `profile.yml` into the `config` folder in your application root.
 ```
 \conf\profiles.yml
 ```
