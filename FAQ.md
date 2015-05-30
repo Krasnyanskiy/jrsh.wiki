@@ -1,3 +1,3 @@
-**Q:** What new features can we expect in the release version of JRSH?
+**Q:** What new features can we expect in the new version of JRSH?
 
 **A:** :+1: 
