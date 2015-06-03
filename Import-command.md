@@ -1,22 +1,28 @@
-### Usage
-```bash
-import <file> <options>
-```
-#### List of possible options
-* with-audit-events
-* with-access-events
-* with-monitoring-events
-* with-events
-* with-update
-* with-skip-user-update
+# Import
+The Import operation imports resources to [JRS](http://community.jaspersoft.com/project/jasperreports-server). You can import a zip file with resources or specify the folder with the unzipped resources to import. It is also possible to specify the import argument:
 
-If you don't specify any option, `import` command will be executed with default options `without-update` and `without-events`.
-#### Real life example
+* Update
+* Skip User Update
+* Include Access Events
+* Include Audit Events
+* Include Monitoring Events
+* Include Server Setting
+
+For further information about import arguments you can refer to the official Jasper Web Services [documentation](http://community.jaspersoft.com/documentation/tibco-jasperreports-server-web-services-guide/v60/v2import-service).
+
+Please note that Jaspersoft does not recommend uploading files greater than 2 gigabytes.
+
+## Syntax
+
+Import resources:
 ```bash
->>> import "/Users/alexkrasnyanskiy/test/test-import-data.zip" \ 
-with-access-events \ 
-with-monitoring-events \ 
-with-update
+$> import "/Users/alex/folder"
 ```
-### Description
-Use the following command to upload a catalog as a zip file and import it with the given options. Specify options as subcommands. You must be authenticated as the system admin (superuser) to use the command. Jaspersoft does not recommend uploading files greater than 2 gigabytes.
+Import an archive file:
+```bash
+$> import "/Users/alex/archive.zip"
+```
+Import resources with specifying import arguments:
+```bash
+$> import "/Users/alex/folder" "with-update" "with-skip-user-update" "with-include-access-events"
+```
