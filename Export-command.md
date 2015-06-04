@@ -1,45 +1,31 @@
-### Usage
+# Export
+The Export operation is used to export resources from the [JRS](http://community.jaspersoft.com/project/jasperreports-server). You can specify which resource you want to export, and it is also possible to specify where you want to save it. Similar to Import operation, you can specify the arguments of Export operation. They are:
 
-```bash
->>> export <options>
-```
-#### List of export options
-* `all`
-* `repo`
-* `user`
-* `role`
+* User Roles
+* Include Audit Events
+* Include Monitoring Events
+* Include Access Events
+* Repository Permissions
 
-If you'll specify the option `all` you'll get a `zip file` with exported JRS configuration, and it would be saved into your current app folder. 
-```bash
-export all
-```
-Similarly, you can get some particular resource if you'll specify a `<path>` as you may see in example below
-```bash
-export repo "/public/Samples/Dashboards/2._Performance_Summary_Dashboard"
-```
-JRSH provides you an opportunity to add some additional keys to the `<path>` option
-```bash
-export repo "/public/Samples/Dashboards/2._Performance_Summary_Dashboard" \ 
-without-events
-```
-#### Additional keys for the `<path>` option
-* without-users-and-roles
-* without-access-events
-* without-audit-events
-* without-monitoring-events
-* without-events
+For further information about export arguments you can refer to the official Jasper Web Services [documentation](http://community.jaspersoft.com/documentation/tibco-jasperreports-server-web-services-guide/v60/v2import-service).
 
-It is also possible to get any role as resource
+## Syntax
+
+Export repository:
 ```bash
-export role "MyOrg/ROLE_ADMIN"
+$> export repository "/public/Samples/Reports/RevenueDetailReport"
 ```
-Furthermore JRSH supports users export
+Export repository with specifying export arguments:
 ```bash
-export user "jasperadmin"
-``` 
-#### Real life example
-```bash
->>> export repo "/public/Samples/Reports" without-users-and-roles
+$> export repository "/public/Samples/Reports/RevenueDetailReport" \ 
+   "with-include-access-events" "with-user-roles"
 ```
-## Description
-Use the following command to download exported resource as zip file. Please notice that you must be authenticated as the system admin (superuser) for the export services.
+Export repository with specifying an export file:
+```bash
+$> export repository "/public/Samples/Reports/RevenueDetailReport" \
+   to "/Users/alex/jrs/downloads/export.zip"
+```
+To export all JRS resources you can use the next operation:
+```bash
+$> export all
+```
