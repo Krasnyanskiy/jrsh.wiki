@@ -1,16 +1,8 @@
-### Usage
+# Help
+To get help on JRSH usage and available JRSH operation you can run Help operation.
+
+## Syntax
+
 ```bash
-help <command>
+$> help
 ```
-It is also possible to get help on any command in the application.
-
-##### Examples 
-```bash
-help export
-help import
-help show
-```
-
-### Description
-
-Use the following command to get a list of available commands and general description of the application. Specify option as command to see detailed help for mentioned command.
