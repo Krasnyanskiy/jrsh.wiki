@@ -1,4 +1,3 @@
-# Import
 The Import operation imports resources to [JRS](http://community.jaspersoft.com/project/jasperreports-server). You can import a zip file with resources or specify the folder with the unzipped resources to import. It is also possible to specify the import argument:
 
 * Update
