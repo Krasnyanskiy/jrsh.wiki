@@ -1,4 +1,4 @@
-The Export operation is used to export resources from the [JRS](http://community.jaspersoft.com/project/jasperreports-server). You can specify which resource you want to export, and it is also possible to specify where you want to save it. Similar to Import operation, you can specify the arguments of Export operation. They are:
+The Export operation is used to export resources from the [JRS](http://community.jaspersoft.com/project/jasperreports-server). You can specify which resource you want to export, and it is also possible to specify where you want to save it. Similar to the Import operation, you can specify the arguments of Export operation. They are:
 
 * User Roles
 * Include Audit Events
