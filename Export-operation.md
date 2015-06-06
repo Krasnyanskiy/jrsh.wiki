@@ -12,7 +12,7 @@ For further information about export arguments you can refer to the official Jas
 
 Export repository:
 ```bash
-$> export repository "/public/Samples/Reports/RevenueDetailReport"
+$> export "/public/Samples/Reports/RevenueDetailReport"
 ```
 Export repository with specifying export arguments:
 ```bash
@@ -21,10 +21,6 @@ $> export repository "/public/Samples/Reports/RevenueDetailReport" \
 ```
 Export repository with specifying an export file:
 ```bash
-$> export repository "/public/Samples/Reports/RevenueDetailReport" \
+$> export "/public/Samples/Reports/RevenueDetailReport" \
    to "/Users/alex/jrs/downloads/export.zip"
-```
-To export all JRS resources you can use the next operation:
-```bash
-$> export all
 ```
