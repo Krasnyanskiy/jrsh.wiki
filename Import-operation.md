@@ -28,3 +28,9 @@ $> import "/Users/alex/folder" \
    "with-skip-user-update" \ 
    "with-include-access-events"
 ```
+
+## Syntax for Windows
+
+```bash
+$> import "C:\\Users\\krasnyanskiy\\downloads\\archive.zip"
+```
