@@ -24,3 +24,10 @@ Export repository with specifying an export file:
 $> export repository "/public/Samples/Reports/RevenueDetailReport" \
    to "/Users/alex/jrs/downloads/export.zip"
 ```
+
+## Syntax for Windows
+
+```bash
+$> export repository "/public/Samples/Reports/RevenueDetailReport" \
+   to "C:\\Users\\krasnyanskiy\\downloads\\export.zip"
+```
