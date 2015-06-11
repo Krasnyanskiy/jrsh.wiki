@@ -31,6 +31,8 @@ $> import "/Users/alex/folder" \
 
 ## Syntax for Windows
 
+If you use Windows OS you need to add double backslash to separate namespace.
+
 ```bash
 $> import "C:\\Users\\krasnyanskiy\\downloads\\archive.zip"
 ```
