@@ -1,1 +1,1 @@
-Welcome to the jrsh wiki!
+Here is the link to project [Javadoc](http://krasnyanskiy.github.io/jrsh/).
